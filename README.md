@@ -19,7 +19,7 @@ The database was designed to address three primary business questions:
 ## Technical Skills & Tools
 
 | Area | Tools and Techniques |
-
+|---|---|
 | Database Management | MySQL 8.0 |
 | Programming | SQL |
 | Database Design | Entity-Relationship Modeling |
