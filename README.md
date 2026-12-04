@@ -50,7 +50,7 @@ The relational design was developed following Third Normal Form (3NF) principles
 
 ### Entity-Relationship Diagram
 
-![CraftsFlow Entity-Relationship Diagram](images/CraftsFlowERD.png)
+![CraftsFlow Entity-Relationship Diagram](Images/CraftsFlowERD.png)
 
 ## SQL Implementation
 
