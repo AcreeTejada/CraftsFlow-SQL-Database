@@ -8,6 +8,12 @@ The project simulates core e-commerce operations and explores how relational dat
 
 All transactional data used in this project is fictional.
 
+## Project Motivation
+
+We chose Etsy because it offered a different approach to e-commerce compared to platforms like Amazon. Its focus on handmade and vintage goods serves a more specialized audience, making it an interesting platform to model. It was also a marketplace that other students in our class had not chosen.
+
+Given how frequently we shop online, we wanted to better understand what happens behind the scenes and how a relational database supports everyday e-commerce operations.
+
 ## Business Questions
 
 The database was designed to address three primary business questions:
@@ -102,6 +108,16 @@ These scenarios demonstrate conditional updates, transactions, row-level locking
 - Inventory depletion estimates assume that recent sales rates remain relatively consistent.
 - Shipping performance calculations are limited to delivered items with reviews and may weight shipments containing multiple reviewed items more heavily.
 - User authorization and access-view concepts were documented as design considerations.
+
+## Challenges and Lessons Learned
+
+One of our initial challenges was determining the relationships between entities and finding the right number of tables. We wanted each table to serve a distinct purpose while remaining connected to the overall database and its business requirements.
+
+Something I found interesting was how closely SQL resembles the English language. Although it can appear intimidating at first, queries become more intuitive once you understand the fundamentals and how different clauses work together.
+
+The more challenging part was translating our business questions into SQL queries and determining which clauses and functions were appropriate.
+
+I also enjoyed the balance between creativity and technical problem-solving. Developing the ERD, relational schema, and project documentation felt like the more creative side of the project, while implementing the database and writing SQL queries challenged our technical understanding.
 
 ## Contributors
 
